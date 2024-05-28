@@ -18,7 +18,7 @@ El dataset contiene una serie de columnas que representan distintas característ
 Adicional se tiene la base de datos en mysql llamada "obesidad" con las siguientes características:
 Nombre, Apellido, Fuma, Agua, ControlCalorias, FrecuenciaEjercicio, TiempoRecreacion, ConsumoAlcohol, MedioTransporte, Obesidad
 
-**# Descripción de los pasos realizados en el proyecto**
+## **Descripción de los pasos realizados en el proyecto**
 
 El proyecto se divide en varios pasos, que se detallan a continuación:
 
