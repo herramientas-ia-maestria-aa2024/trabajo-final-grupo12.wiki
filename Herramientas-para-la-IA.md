@@ -1,14 +1,14 @@
 # 
 ![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/7c2334a7-0173-42b2-9543-e33d2336ead7)
 
-**Trabajo Final de Herramientas para la IA.**
+## **Trabajo Final de Herramientas para la IA.**
 # Grupo # 12
 # Integrantes: 
 * Jonathan Mejía
 * Tatiana Naranjo
 * Mauricio Aigaje
 
-**# Introducción**
+## **Introducción**
 El presente trabajo, representa un proyecto de análisis de datos relacionado con la obesidad y utiliza diversas tecnologías y librerías para su desarrollo. La obesidad es un problema de salud pública global que ha aumentado significativamente en las últimas décadas y se asocia con múltiples enfermedades crónicas, como diabetes, enfermedades cardiovasculares y algunos tipos de cáncer.
 
 El objetivo de este proyecto es explorar y analizar un conjunto de datos que se encuentran en un archivo csv  y sql, las cuales contienen información relevante sobre factores relacionados con la obesidad, como género, edad, estatura, peso, historial familiar, consumo de calorías, entre otros. Mediante el uso de técnicas de análisis de datos y visualización mediante gráficas, se pretende obtener insights valiosos sobre relaciones y características asociadas a la obesidad.
@@ -17,7 +17,7 @@ El análisis de datos desempeña un papel fundamental en la comprensión de los 
 
 El proyecto se basa en el uso de tecnologías como Python, Pandas, NumPy, SQLAlchemy y Bokeh, que son ampliamente utilizadas en el análisis de datos y la visualización. Estas herramientas proporcionan funcionalidades avanzadas para el procesamiento y análisis de datos, así como la creación de visualizaciones interactivas y efectivas.
 
-**# Marco teórico de las tecnologías/librerías usadas**
+## **Marco teórico de las tecnologías/librerías usadas**
 
 En este proyecto se emplean diversas tecnologías y librerías para el análisis de datos y la visualización. Algunas de ellas son:
 
