@@ -4,16 +4,16 @@ Se utilizó la plataforma Jupyter Lab para realizar la ejecución del proyecto. 
 
 El dataset contiene una serie de columnas que representan distintas características de los individuos estudiados. Algunas de las columnas más relevantes incluyen:
 
-Nombre: El nombre del individuo registrado en el dataset.
-Apellido: El apellido del individuo registrado en el dataset.
-Género: El género del individuo, que puede ser masculino o femenino.
-Edad: La edad del individuo en años.
-Estatura: La estatura del individuo en metros.
-Peso: El peso del individuo en kilogramos.
-HistorialFamiliar: Una indicación de si el individuo tiene antecedentes familiares de obesidad.
-ConsumeCalorias: Una indicación de si el individuo consume calorías de forma regular.
-ComidasDiarias: El número de comidas que el individuo realiza diariamente.
-AlimentosEntreComidas: Una indicación de si el individuo consume alimentos entre las comidas principales.
+* Nombre: El nombre del individuo registrado en el dataset.
+* Apellido: El apellido del individuo registrado en el dataset.
+* Género: El género del individuo, que puede ser masculino o femenino.
+* Edad: La edad del individuo en años.
+* Estatura: La estatura del individuo en metros.
+* Peso: El peso del individuo en kilogramos.
+* HistorialFamiliar: Una indicación de si el individuo tiene antecedentes familiares de obesidad.
+* ConsumeCalorias: Una indicación de si el individuo consume calorías de forma regular.
+* ComidasDiarias: El número de comidas que el individuo realiza diariamente.
+* AlimentosEntreComidas: Una indicación de si el individuo consume alimentos entre las comidas principales.
 
 Adicional se tiene la base de datos en mysql llamada "obesidad" con las siguientes características:
 Nombre, Apellido, Fuma, Agua, ControlCalorias, FrecuenciaEjercicio, TiempoRecreacion, ConsumoAlcohol, MedioTransporte, Obesidad
