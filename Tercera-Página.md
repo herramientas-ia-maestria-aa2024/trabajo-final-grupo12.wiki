@@ -28,7 +28,7 @@
 
 
 
-**# Conclusiones**
+## **Conclusiones**
 
 En base al análisis realizado en este proyecto, se pueden obtener diversas conclusiones sobre los datos relacionados con la obesidad:
 1. En este proyecto, hemos utilizado diferentes librerías y tecnologías, como Python, Pandas, NumPy, SQLAlchemy, Matplotlib y Bokeh, para realizar un análisis de datos exhaustivo sobre la obesidad. Estas herramientas nos han permitido procesar, limpiar y visualizar los datos de manera efectiva, y generar conocimientos valiosos sobre los factores que contribuyen a esta condición de salud.
