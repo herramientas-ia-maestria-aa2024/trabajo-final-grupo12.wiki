@@ -9,9 +9,9 @@
 * Mauricio Aigaje
 
 **# Introducción**
-El presente trabajo, representa un proyecto de análisis de datos relacionado con la obesidad y utiliza diversas tecnologías y librerías para su desarrollo. La obesidad es un problema de salud pública global que ha aumentado significativamente en las últimas décadas y se asocia con múltiples enfermedades crónicas, como diabetes, enfermedades cardiovasculares y algunos tipos de cáncer.
+>  El presente trabajo, representa un proyecto de análisis de datos relacionado con la obesidad y utiliza diversas tecnologías y librerías para su desarrollo. La obesidad es un problema de salud pública global que ha aumentado significativamente en las últimas décadas y se asocia con múltiples enfermedades crónicas, como diabetes, enfermedades cardiovasculares y algunos tipos de cáncer.
 
-El objetivo de este proyecto es explorar y analizar un conjunto de datos que se encuentran en un archivo csv  y sql, las cuales contienen información relevante sobre factores relacionados con la obesidad, como género, edad, estatura, peso, historial familiar, consumo de calorías, entre otros. Mediante el uso de técnicas de análisis de datos y visualización mediante gráficas, se pretende obtener insights valiosos sobre relaciones y características asociadas a la obesidad.
+> El objetivo de este proyecto es explorar y analizar un conjunto de datos que se encuentran en un archivo csv  y sql, las cuales contienen información relevante sobre factores relacionados con la obesidad, como género, edad, estatura, peso, historial familiar, consumo de calorías, entre otros. Mediante el uso de técnicas de análisis de datos y visualización mediante gráficas, se pretende obtener insights valiosos sobre relaciones y características asociadas a la obesidad.
 
 El análisis de datos desempeña un papel fundamental en la comprensión de los factores que contribuyen a la obesidad y en la identificación de posibles intervenciones o estrategias para abordar este problema de salud. Al utilizar tecnologías y librerías especializadas en el análisis de datos, se pueden realizar tareas como la limpieza y preparación de datos, el cálculo de métricas relevantes, la generación de visualizaciones interactivas y la obtención de conclusiones basadas en evidencia a partir de los datos.
 
