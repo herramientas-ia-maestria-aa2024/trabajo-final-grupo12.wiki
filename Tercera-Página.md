@@ -7,19 +7,22 @@
 
 ![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/8a56ca88-a59d-40db-9077-7bf7244fcfc8)
 
-3. Histograma de edades: Utilizando la librería Bokeh, se ha creado un histograma interactivo que muestra la distribución de las edades en el conjunto de datos. Este histograma permite identificar la distribución de edades y analizar la concentración de individuos en diferentes rangos de edad.
+3. Esta gráfica de barras que muestra la distribución de las diferentes categorías de Índice de Masa Corporal (IMC) entre los individuos del conjunto de datos. Esta gráfica permite visualizar de manera rápida cuántos individuos pertenecen a cada categoría de IMC, facilitando la identificación de la categoría predominante en el grupo de estudio.
 
-![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/77047570-a25f-4c82-9375-c02b4ec0cc81)
+![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/0deecac7-96a1-40e7-8cdb-312a2499a0f8)
 
-4. Gráfico de dispersión de peso vs estatura: También con Bokeh, se ha generado un gráfico de dispersión interactivo que representa el peso en función de la estatura. Este gráfico permite visualizar la relación entre estas dos variables y detectar posibles patrones o correlaciones entre ellas.
+4. Esta gráfica nos muestra la relación entre Edad e IMC mediante un gráfico de dispersión, este gráfico es útil para observar si existe alguna correlación o patrón entre la edad y el IMC entre los individuos del conjunto de datos. Por ejemplo, se puede investigar si las personas de ciertas edades tienden a tener un IMC más alto o más bajo.
 
-![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/ab4c48e1-0bcd-4a38-9ae9-659068b00a68)
+![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/ae28bf06-ef38-4094-9308-3374dbb23022)
 
-5. 
-![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/d4b89dcb-4cff-4d0e-96e5-3de5e863bb92)
+5. Esta gráfica presentada en barras muestra la relación entre el consumo de calorías y la varianza de edades de los individuos en el conjunto de datos.
 
-6. 
-![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/43e0a3b0-fc10-415d-8706-a66a2ff414c6)
+![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/51a44876-356a-4382-96c3-db5fde810d12)
+
+6. La gráfica siguiente presentada mediante barras, muestra la relación entre diferentes categorías de obesidad y la altura promedio de los individuos en cada categoría.
+
+![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo12/assets/166950634/8ec22e75-04c9-4878-bfef-a6395dcc360d)
+
 
 
 **# Conclusiones**
