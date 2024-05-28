@@ -1,4 +1,4 @@
-**# Descripción del dataset usado**
+## **Descripción del dataset usado**
 
 Se utilizó la plataforma Jupyter Lab para realizar la ejecución del proyecto. El dataset utilizado en este proyecto es un archivo CSV llamado "ObesityDataSet_raw_and_data_sinthetic.csv". Este conjunto de datos proporciona información detallada sobre diferentes variables relacionadas con la obesidad y está diseñado para permitir un análisis exhaustivo de los factores que contribuyen a esta condición.
 
