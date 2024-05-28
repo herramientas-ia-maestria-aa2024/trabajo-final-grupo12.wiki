@@ -1,4 +1,4 @@
-**# Visualizaciones generadas**
+##**Visualizaciones generadas**
 ## Matplotlib
 1. Gráfico de barras de distribución de obesidad por género: Utilizando la librería Matplotlib, se ha creado un gráfico de barras que muestra la distribución de la obesidad por género. Este gráfico permite visualizar cómo se distribuye la obesidad en hombres y mujeres, proporcionando una visión general de las diferencias entre ambos grupos en términos de prevalencia de obesidad.
 
